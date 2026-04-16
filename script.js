@@ -1,6 +1,6 @@
 /* ============================================================
    GÓNGORA DESPACHOS — script.js
-   Funcionalidades: Navbar, Slider, Scroll Reveal, WhatsApp Form
+   Funcionalidades: Navbar, Slider, Scroll Reveal, WhatsApp Form, Loader
    ============================================================ */
 
 'use strict';
@@ -8,6 +8,21 @@
 /* ── Helpers ──────────────────────────────────────────────── */
 const $ = (sel, ctx = document) => ctx.querySelector(sel);
 const $$ = (sel, ctx = document) => [...ctx.querySelectorAll(sel)];
+
+/* ─── 0. LOADER (pantalla de carga) ─────────────────────── */
+(function initLoader() {
+  const loader = $('#loader');
+  if (!loader) return;
+
+  window.addEventListener('load', () => {
+    setTimeout(() => {
+      loader.classList.add('hidden');
+      setTimeout(() => {
+        loader.style.display = 'none';
+      }, 500);
+    }, 300); // pequeño retardo para asegurar que todo se vea bien
+  });
+})();
 
 /* ─── 1. NAVBAR: scroll class + mobile toggle ─────────────── */
 (function initNavbar() {
@@ -342,7 +357,6 @@ const $$ = (sel, ctx = document) => [...ctx.querySelectorAll(sel)];
 
 /* ─── 9. PAGE TRANSITION (internal links) ────────────────── */
 (function initPageTransition() {
-  // Add fade-in on page load
   document.body.style.opacity = '0';
   document.body.style.transition = 'opacity .4s ease';
 
@@ -352,10 +366,8 @@ const $$ = (sel, ctx = document) => [...ctx.querySelectorAll(sel)];
     });
   });
 
-  // Fade out before navigating
   $$('a[href]').forEach(a => {
     const href = a.getAttribute('href');
-    // Only internal .html links, not anchors or external
     if (!href || href.startsWith('#') || href.startsWith('http') ||
         href.startsWith('mailto') || href.startsWith('tel') ||
         href.startsWith('https') || a.target === '_blank') return;

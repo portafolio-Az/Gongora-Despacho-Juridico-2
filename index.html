@@ -2,14 +2,21 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Góngora Despachos | Asesoría Legal en Mérida, Yucatán</title>
   <meta name="description" content="Despacho jurídico en Mérida, Yucatán. Especialistas en amparos, derecho penal, civil, familiar, laboral, mercantil, corporativo y trámites notariales." />
   <link rel="stylesheet" href="styles.css" />
-  <!-- Favicon placeholder -->
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚖️</text></svg>" />
 </head>
 <body>
+
+<!-- ======================================================
+     LOADER (pantalla de carga)
+====================================================== -->
+<div id="loader" class="loader">
+  <div class="loader__spinner"></div>
+  <div class="loader__text">Cargando...</div>
+</div>
 
 <!-- ======================================================
      TOP BAR
@@ -17,40 +24,32 @@
 <div id="top-bar">
   <div class="top-bar__inner">
     <div class="top-bar__contacts">
-      <!-- Phone -->
       <a href="tel:+525544705244">
         <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.18h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 8.91a16 16 0 0 0 6 6l.73-.73a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
         <span>(55) 4470-5244</span>
       </a>
-      <!-- Email -->
       <a href="mailto:contacto@gongoradespachos.com">
         <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
         <span>contacto@gongoradespachos.com</span>
       </a>
-      <!-- Address -->
       <a href="https://maps.google.com/?q=Mérida,Yucatán,México" target="_blank" rel="noopener" class="contact-address">
         <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
         <span>Mérida, Yucatán, México</span>
       </a>
     </div>
     <div class="top-bar__social">
-      <!-- Facebook -->
       <a href="#" target="_blank" rel="noopener" aria-label="Facebook">
         <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
       </a>
-      <!-- Instagram -->
       <a href="#" target="_blank" rel="noopener" aria-label="Instagram">
         <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
       </a>
-      <!-- TikTok -->
       <a href="#" target="_blank" rel="noopener" aria-label="TikTok">
         <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.32 6.32 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.27 8.27 0 0 0 4.84 1.55V6.79a4.85 4.85 0 0 1-1.07-.1z"/></svg>
       </a>
-      <!-- LinkedIn -->
       <a href="#" target="_blank" rel="noopener" aria-label="LinkedIn">
         <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
       </a>
-      <!-- WhatsApp -->
       <a href="https://wa.me/525544705244" target="_blank" rel="noopener" aria-label="WhatsApp">
         <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
       </a>
@@ -63,18 +62,14 @@
 ====================================================== -->
 <nav id="navbar">
   <div class="nav__inner">
-    <!-- Logo -->
     <a href="index.html" class="nav__logo">
       <span class="nav__logo-main">Góngora</span>
       <span class="nav__logo-sub">Despachos Jurídicos</span>
     </a>
 
-    <!-- Desktop Menu -->
     <ul class="nav__menu">
       <li class="nav__item"><a href="index.html" class="nav__link active">Inicio</a></li>
       <li class="nav__item"><a href="#sobre-nosotros" class="nav__link">Nosotros</a></li>
-
-      <!-- Dropdown: Áreas de Práctica -->
       <li class="nav__item">
         <a href="#areas" class="nav__link">
           Áreas de Práctica
@@ -92,7 +87,6 @@
           <a href="corporativo.html">Derecho Corporativo</a>
         </div>
       </li>
-
       <li class="nav__item"><a href="#proceso" class="nav__link">Proceso</a></li>
       <li class="nav__item"><a href="#contacto" class="nav__link">Contacto</a></li>
       <li class="nav__item">
@@ -103,14 +97,12 @@
       </li>
     </ul>
 
-    <!-- Hamburger -->
     <button class="nav__hamburger" id="hamburger" aria-label="Abrir menú">
       <span></span><span></span><span></span>
     </button>
   </div>
 </nav>
 
-<!-- Mobile Menu -->
 <div class="nav__mobile" id="mobileMenu">
   <a href="index.html" class="nav__mobile-link">Inicio</a>
   <a href="#sobre-nosotros" class="nav__mobile-link">Nosotros</a>
@@ -142,7 +134,6 @@
   <section class="hero" id="inicio">
     <div class="hero__slides">
 
-      <!-- Slide 1 -->
       <div class="hero__slide active">
         <div class="hero__content">
           <span class="hero__eyebrow">Despacho Jurídico en Mérida</span>
@@ -155,7 +146,6 @@
         </div>
       </div>
 
-      <!-- Slide 2 -->
       <div class="hero__slide">
         <div class="hero__content">
           <span class="hero__eyebrow">Especialistas en Derecho Penal</span>
@@ -168,7 +158,6 @@
         </div>
       </div>
 
-      <!-- Slide 3 -->
       <div class="hero__slide">
         <div class="hero__content">
           <span class="hero__eyebrow">Derecho Familiar y Civil</span>
@@ -181,9 +170,8 @@
         </div>
       </div>
 
-    </div><!-- /.hero__slides -->
+    </div>
 
-    <!-- Arrows -->
     <div class="hero__arrows">
       <button class="hero__arrow" id="slidePrev" aria-label="Anterior">
         <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
@@ -193,7 +181,6 @@
       </button>
     </div>
 
-    <!-- Dots -->
     <div class="hero__dots">
       <button class="hero__dot active" data-slide="0" aria-label="Slide 1"></button>
       <button class="hero__dot" data-slide="1" aria-label="Slide 2"></button>
@@ -205,7 +192,6 @@
   <section class="section about" id="sobre-nosotros">
     <div class="container">
       <div class="about__grid">
-        <!-- Imagen -->
         <div class="about__img-wrap reveal from-left">
           <img
             src="https://images.unsplash.com/photo-1521791136064-7986c2920216?w=800&q=80"
@@ -218,7 +204,6 @@
           </div>
         </div>
 
-        <!-- Texto -->
         <div class="reveal from-right">
           <span class="section-label">Sobre Nosotros</span>
           <h2 class="section-title">Un Despacho Comprometido con la Justicia</h2>
@@ -260,7 +245,6 @@
       </div>
 
       <div class="areas__grid">
-
         <article class="area-card reveal reveal-delay-1">
           <div class="area-card__icon">
             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
@@ -333,13 +317,11 @@
           <a href="corporativo.html" class="area-card__link">Ver más <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
         </article>
 
-        <!-- CTA card -->
         <article class="area-card reveal reveal-delay-3" style="background:var(--navy);border-color:var(--gold);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:16px;">
           <div style="font-family:'Playfair Display',serif;font-size:1.2rem;color:var(--white);">¿No encuentras tu caso?</div>
           <p style="font-size:.875rem;color:rgba(255,255,255,.7);line-height:1.6;">Contáctanos y un abogado evaluará tu situación sin costo.</p>
           <a href="https://wa.me/525544705244?text=Hola,%20tengo%20una%20consulta%20legal" target="_blank" class="btn btn-gold" style="font-size:.8rem;padding:10px 24px;">Consulta Gratis</a>
         </article>
-
       </div>
     </div>
   </section>
@@ -348,7 +330,6 @@
   <section class="section why" id="por-que-elegirnos">
     <div class="container">
       <div class="why__grid">
-        <!-- Texto + features -->
         <div>
           <span class="section-label">¿Por Qué Elegirnos?</span>
           <h2 class="section-title light">Compromiso Legal<br>que Marca la Diferencia</h2>
@@ -387,7 +368,6 @@
           </div>
         </div>
 
-        <!-- Imagen -->
         <div class="why__img-wrap reveal from-right">
           <img
             src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?w=800&q=80"
@@ -534,7 +514,6 @@
       </div>
 
       <div class="contact__grid">
-        <!-- Formulario -->
         <div class="contact__form reveal from-left">
           <h3 style="font-family:'Playfair Display',serif;font-size:1.4rem;color:var(--navy);margin-bottom:8px;">Envíenos un Mensaje</h3>
           <p style="font-size:.85rem;color:var(--gray-mid);margin-bottom:28px;">Al enviar, sus datos se compartirán por WhatsApp con nuestro equipo.</p>
@@ -582,7 +561,6 @@
           </button>
         </div>
 
-        <!-- Info + Mapa -->
         <div class="contact__info reveal from-right">
           <div class="contact__info-item">
             <div class="contact__info-icon">
@@ -645,7 +623,6 @@
 ====================================================== -->
 <footer class="footer">
   <div class="footer__grid">
-    <!-- Col 1: Brand -->
     <div>
       <div class="footer__logo-main">Góngora</div>
       <div class="footer__logo-sub">Despachos Jurídicos</div>
@@ -659,7 +636,6 @@
       </div>
     </div>
 
-    <!-- Col 2: Quick Links -->
     <div>
       <div class="footer__col-title">Navegación</div>
       <ul class="footer__links">
@@ -672,7 +648,6 @@
       </ul>
     </div>
 
-    <!-- Col 3: Areas -->
     <div>
       <div class="footer__col-title">Áreas Legales</div>
       <ul class="footer__links">
@@ -687,7 +662,6 @@
       </ul>
     </div>
 
-    <!-- Col 4: Contact -->
     <div>
       <div class="footer__col-title">Contacto</div>
       <div class="footer__contact-item">
@@ -712,7 +686,6 @@
     </div>
   </div>
 
-  <!-- Footer Bottom -->
   <div class="footer__bottom">
     <p>© 2024 Góngora Despachos Jurídicos. Todos los derechos reservados.</p>
     <div class="footer__bottom-links">
@@ -722,16 +695,11 @@
   </div>
 </footer>
 
-<!-- ======================================================
-     FLOATING BUTTONS
-====================================================== -->
 <div class="float-btns">
-  <!-- Scroll to top -->
   <button class="float-btn float-btn--top" id="scrollTop" aria-label="Ir al inicio">
     <span class="float-btn__label">Ir al inicio</span>
     <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
   </button>
-  <!-- WhatsApp -->
   <a href="https://wa.me/525544705244?text=Hola,%20quiero%20información%20sobre%20sus%20servicios%20legales" target="_blank" rel="noopener" class="float-btn float-btn--wa" aria-label="WhatsApp">
     <span class="float-btn__label">Escríbenos</span>
     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
