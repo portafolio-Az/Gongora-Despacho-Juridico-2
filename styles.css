@@ -1413,3 +1413,224 @@ textarea.form-control { resize: vertical; min-height: 120px; }
   .hero__content { padding: 28px; }
   .float-btns { right: 16px; bottom: 20px; }
 }
+
+/* ============================================================
+   PÁGINAS INTERNAS (Amparos, Notarial, Penal)
+   Layouts de 2 y 3 columnas, tarjetas, etc.
+   ============================================================ */
+
+.internal-main {
+  padding: 70px 0 100px;
+}
+.internal-section {
+  margin-bottom: 80px;
+}
+.internal-section:last-child {
+  margin-bottom: 0;
+}
+.internal-h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: var(--navy);
+  margin-bottom: 1rem;
+}
+.text-center {
+  text-align: center;
+}
+.gold-divider {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin: 32px 0;
+}
+.gold-divider::before,
+.gold-divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold-pale));
+}
+.gold-divider::after {
+  background: linear-gradient(90deg, var(--gold-pale), transparent);
+}
+.gold-divider span {
+  font-size: 0.7rem;
+  letter-spacing: 0.3em;
+  color: var(--gold);
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+/* Layout 2 columnas */
+.two-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: center;
+}
+.two-columns--reverse {
+  direction: rtl;
+}
+.two-columns--reverse > * {
+  direction: ltr;
+}
+.internal-img {
+  width: 100%;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  object-fit: cover;
+  height: auto;
+}
+
+/* Layout 3 columnas */
+.three-columns {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+  margin-top: 40px;
+}
+.benefit-card,
+.service-card,
+.criminal-card {
+  background: var(--off-white);
+  padding: 32px 24px;
+  border-radius: var(--radius);
+  text-align: center;
+  transition: all var(--transition);
+  border: 1px solid var(--gray-light);
+}
+.benefit-card:hover,
+.service-card:hover,
+.criminal-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow);
+  border-color: var(--gold-pale);
+}
+.benefit-icon,
+.service-icon,
+.criminal-icon {
+  font-size: 2.4rem;
+  margin-bottom: 20px;
+  display: inline-block;
+}
+.benefit-card h4,
+.service-card h4,
+.criminal-card h4 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.2rem;
+  color: var(--navy);
+  margin-bottom: 12px;
+}
+.benefit-card p,
+.service-card p,
+.criminal-card p {
+  font-size: 0.875rem;
+  color: var(--gray-dark);
+  line-height: 1.6;
+}
+
+/* Listas internas */
+.internal-list {
+  list-style: none;
+  margin: 20px 0;
+}
+.internal-list li {
+  padding: 8px 0;
+  padding-left: 28px;
+  position: relative;
+  font-size: 0.95rem;
+  color: var(--gray-dark);
+}
+.internal-list li::before {
+  content: "⚖️";
+  position: absolute;
+  left: 0;
+  top: 8px;
+  font-size: 0.9rem;
+}
+
+/* CTA interna */
+.internal-cta {
+  background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
+  padding: 60px 48px;
+  border-radius: var(--radius);
+  text-align: center;
+  color: white;
+  margin-top: 60px;
+}
+.internal-cta h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.8rem;
+  margin-bottom: 16px;
+}
+.internal-cta p {
+  font-size: 1rem;
+  max-width: 600px;
+  margin: 0 auto 24px;
+  opacity: 0.9;
+}
+.internal-cta .btn-gold {
+  background: var(--gold);
+  color: var(--navy);
+}
+.internal-cta .btn-gold:hover {
+  background: var(--gold-light);
+}
+
+/* Stats banner para penal */
+.stats-banner {
+  display: flex;
+  justify-content: space-between;
+  background: var(--off-white);
+  border-radius: var(--radius);
+  padding: 40px 20px;
+  text-align: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.stat-item {
+  flex: 1;
+}
+.stat-number {
+  display: block;
+  font-family: 'Playfair Display', serif;
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: var(--gold);
+  margin-bottom: 8px;
+}
+.stat-item span:last-child {
+  font-size: 0.9rem;
+  color: var(--gray-dark);
+}
+
+/* Responsive para páginas internas */
+@media (max-width: 900px) {
+  .two-columns {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .three-columns {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .internal-cta {
+    padding: 40px 24px;
+  }
+  .internal-cta h3 {
+    font-size: 1.4rem;
+  }
+}
+@media (max-width: 640px) {
+  .three-columns {
+    grid-template-columns: 1fr;
+  }
+  .stats-banner {
+    flex-direction: column;
+    gap: 24px;
+  }
+  .gold-divider span {
+    font-size: 0.6rem;
+    letter-spacing: 0.2em;
+  }
+}
